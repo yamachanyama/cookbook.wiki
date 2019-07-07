@@ -1,1 +1,1 @@
-This is from Angular startbook chapter9-10
+Mock is here https://stackblitz.com/github/yamachanyama/cookbook
